@@ -1,0 +1,32 @@
+{
+  "email": "",
+  "password": "",
+  "districtName": "Chikmagalur",
+  "trekName": "Gangadikal Trek",
+  "date": "2026-07-15",
+  "slotName": "Morning",
+  "mobile": "9876543210",
+  "trekkers": [
+    {
+      "name": "John Doe",
+      "age": 28,
+      "gender": "Male",
+      "idType": "Aadhaar",
+      "idNumber": "1234 5678 9012"
+    },
+    {
+      "name": "Jane Smith",
+      "age": 26,
+      "gender": "Female",
+      "idType": "Passport",
+      "idNumber": "Z1234567"
+    },
+    {
+      "name": "John Doe",
+      "age": 28,
+      "gender": "Male",
+      "idType": "Aadhaar",
+      "idNumber": "1234 5678 9012"
+    }
+  ]
+}
